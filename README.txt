@@ -1,0 +1,2 @@
+SurfaceMeasure Mobile 1.1
+Upload all files except this README to a public GitHub repository root. Enable GitHub Pages from main / root. Open the HTTPS Pages URL in Android Chrome, then menu > Add to Home screen / Install app. Camera permissions may be requested. Offline after initial successful caching. For ruler mode enter known mark distance in mm and tap the two marks, then trace outline manually. Keep camera perpendicular. Four-corner rectangle mode supports perspective correction. AR not implemented. Browser/device and physical accuracy not validated.
